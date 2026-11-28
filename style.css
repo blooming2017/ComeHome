@@ -1,0 +1,63 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #123c36;
+  color: #fff8dc;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100svh;
+  background: radial-gradient(ellipse at 18% 4%, #266959, transparent 55%),
+    radial-gradient(ellipse at 92% 90%, #245a72, transparent 55%);
+}
+main { width: min(100% - 2rem, 41rem); margin: auto; padding: clamp(1rem, 5vw, 3rem) 0; }
+header, .tracker { display: flex; justify-content: space-between; align-items: center; gap: .75rem; }
+.brand { font-size: 1.45rem; font-weight: 850; }
+#stars { background: #ffe48a; color: #443200; padding: .45rem .8rem; border-radius: 2rem; font-weight: 750; }
+.tracker { flex-wrap: wrap; margin: 1.5rem 0 1rem; }
+progress { width: 100%; height: .7rem; accent-color: #fcd56a; }
+.card {
+  background: #fff9e8;
+  color: #143e35;
+  text-align: center;
+  border-radius: 2rem;
+  padding: clamp(1rem, 5vw, 2.3rem);
+  box-shadow: 0 .55rem 0 #0d2e2a, 0 1.4rem 3rem #082c2870;
+}
+h1 { font-size: clamp(1.7rem, 5vw, 2.5rem); margin: .3rem 0; }
+p { line-height: 1.55; }
+.label { font-weight: 750; color: #396449; margin: 0; }
+.character {
+  display: grid;
+  place-items: center;
+  margin: 1.1rem auto;
+  width: 8rem;
+  height: 8rem;
+  border-radius: 1.35rem;
+  border: 2px solid #a3c69e;
+  background: linear-gradient(90deg, transparent 49.5%, #c6dbb7 50%, transparent 50.5%),
+    linear-gradient(transparent 49.5%, #c6dbb7 50%, transparent 50.5%), #e4f1cf;
+  font-size: 4.6rem;
+  font-family: "Kaiti SC", KaiTi, serif;
+}
+.example { font-size: 1.5rem; font-weight: 700; margin: .6rem 0; }
+.actions, .options { display: flex; flex-wrap: wrap; gap: .65rem; justify-content: center; }
+button {
+  min-height: 3rem;
+  padding: .6rem 1rem;
+  border: 2px solid #24644d;
+  border-radius: .85rem;
+  background: #fffef7;
+  color: #164733;
+  font: inherit;
+  font-weight: 750;
+  cursor: pointer;
+}
+button.primary { background: #175e45; color: white; }
+.options button { min-width: 3.75rem; font-size: 1.55rem; }
+button:disabled { opacity: .65; cursor: default; }
+button:focus-visible { outline: 3px solid #a04b19; outline-offset: 3px; }
+#feedback { margin: .75rem 0; min-height: 1.55em; }
+footer, #storage { text-align: center; margin-top: 1.35rem; line-height: 1.6; }
+[hidden] { display: none !important; }
